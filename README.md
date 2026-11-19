@@ -9,7 +9,7 @@ This repository contains the PyTorch training and inference implementation provi
 - `train.py` — training and validation logic.
 - `run.py` — patch-based inference and weighted reconstruction.
 - `tif2h5.py`, `dataset.py`, `patchify.py` — data conversion, loading, and patch handling.
-- `samplings.py`, `utils.py`, `loss_fn.py` — acquisition simulation and utilities.
+- `samplings.py`, `utils.py` — acquisition simulation and utilities.
 - `models/` — IRIS and four comparison architectures.
 - `params.json` — settings preserved from the original submission.
 
