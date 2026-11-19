@@ -1,0 +1,16 @@
+python==3.11
+pytorch
+torchvision
+h5py
+scikit-image
+numpy==1.24.3
+pyyaml
+matplotlib
+pandas
+tifffile
+scipy
+torchinfo
+tqdm
+einops
+timm
+openpyxl
