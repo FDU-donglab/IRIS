@@ -40,5 +40,4 @@ def main(config_path="./params.json", test_path=None):
 
 
 if __name__ == '__main__':
-    main(config_path="/data/root/AngXuan/1-VolSR_Spatial/20251223/pth_IRIS_8x_202611112327/config.json",
-         test_path="/data/root/AngXuan/Data/Resolution/downsampled_y_8")
+    main(config_path=cmd_args.config_path, test_path=cmd_args.test_path)
