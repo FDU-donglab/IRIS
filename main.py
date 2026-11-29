@@ -40,4 +40,15 @@ def main(config_path="./params.json", test_path=None):
 
 
 if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--config-path', '--config_path',
+                        dest='config_path',
+                        type=str,
+                        default='./params.json')
+    parser.add_argument('--test-path', '--test_path',
+                        dest='test_path',
+                        type=str,
+                        default=None)
+    cmd_args = parser.parse_args()
+
     main(config_path=cmd_args.config_path, test_path=cmd_args.test_path)
