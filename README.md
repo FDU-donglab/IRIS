@@ -305,8 +305,8 @@ For the supplied checkpoint, use `down_ratio: 8`, `upsampling_strategy: "IRIS"`,
 - **Configuration paths:** Run commands from the repository root, or use absolute paths in the JSON configuration and command-line arguments. The `results_dir` path is interpreted relative to the current working directory. Use forward slashes in paths for command-line arguments, including on Windows.
 - **Sampling geometry:** The supplied checkpoint is configured for 8× reconstruction along Y only. Do not use it with 2D downsampling or a different sampling factor without an appropriately trained model.
 
-## Citation and license
+## Citation
 
-If you use IRIS in academic work, please cite the associated IRIS publication. The full bibliographic information and DOI can be added here after publication.
+If you use IRIS in academic work, please cite the associated IRIS publication. 
+Ang Xuan, Yuanjie Gu et al. Breaking the speed limit in two-photon microscopy via deep-learning imaging reconstruction from anisotropic sparse sampling, 01 April 2026, PREPRINT (Version 1) available at Research Square [https://doi.org/10.21203/rs.3.rs-9267461/v1]
 
-The repository does not currently include a `LICENSE` file. Unless a license is added, no permission for reuse or redistribution should be assumed. The comparison implementations may also be subject to their respective upstream licenses and attribution requirements; please review those terms before redistribution.
