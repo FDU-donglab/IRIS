@@ -1,0 +1,12 @@
+GPU: 0,1,2,3
+batch_size: 16
+data_dir: /data/root/AngXuan/Data/Simulation/GCaMP6s/WithoutMotion/without_noise_bilinear_x2-512/
+down_ratio: 8
+epochs: 200
+lr: 0.0001
+model_type: IRIS
+num_workers: 4
+output_dir: /data/root/AngXuan/1-VolSR_Spatial/IRIS-main/results_IRIS_8x_202611301412
+pin_memory: true
+pth_dir: /data/root/AngXuan/1-VolSR_Spatial/IRIS-main/pth_IRIS_8x_202611301412
+weight_pth: 0
