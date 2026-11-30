@@ -27,7 +27,6 @@ from models.RCAN import RCAN
 import samplings
 from torch.cuda.amp import GradScaler, autocast
 from utils import args2json
-from loss_fn import CharbonnierLoss, CompositeLoss
 
 
 # Own the training loop, validation logic, and checkpoint handling.
@@ -63,7 +62,7 @@ class training_class():
     def train(self, args):
         prev_time = time.time()
         time_start = time.time()
-        loss_MSE = torch.nn.MSELoss().cuda()
+        MSE = torch.nn.MSELoss().cuda()
         scaler = GradScaler()
         pth_path = ''
 
@@ -244,7 +243,7 @@ class training_class():
                             if epoch < 0.6*self.epochs :
                         # Exclude acquired scan rows during the initial masked-loss phase.
                                 mask = torch.arange(output.shape[-2], device=output.device) % self.down_ratio != self.down_ratio // 2
-                                Loss_train = MSE(output[..., mask, :], target[..., mask, :])
+                                Loss_val = MSE(output[..., mask, :], target[..., mask, :])
                             else:
                                 Loss_val = MSE(output, target)
 
