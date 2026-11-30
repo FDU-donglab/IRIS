@@ -13,7 +13,7 @@ This README describes environment setup, training-data preparation, model traini
 - [Train an IRIS model](#train-an-iris-model)
 - [Run inference on your own data](#run-inference-on-your-own-data)
 - [Implementation notes](#implementation-notes)
-- [Citation and license](#citation-and-license)
+- [Citation](#citation)
 
 ## Repository structure
 
