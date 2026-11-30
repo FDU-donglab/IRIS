@@ -308,5 +308,5 @@ For the supplied checkpoint, use `down_ratio: 8`, `upsampling_strategy: "IRIS"`,
 ## Citation
 
 If you use IRIS in academic work, please cite the associated IRIS publication. 
-Ang Xuan, Yuanjie Gu et al. Breaking the speed limit in two-photon microscopy via deep-learning imaging reconstruction from anisotropic sparse sampling, 01 April 2026, PREPRINT (Version 1) available at Research Square [https://doi.org/10.21203/rs.3.rs-9267461/v1]
+Ang Xuan, Yuanjie Gu, Yiqun Wang et al. Breaking the speed limit in two-photon microscopy via deep-learning imaging reconstruction from anisotropic sparse sampling, 01 April 2026, PREPRINT (Version 1) available at Research Square [https://doi.org/10.21203/rs.3.rs-9267461/v1]
 
